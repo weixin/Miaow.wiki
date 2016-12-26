@@ -6,7 +6,7 @@
 一键更新最新版 UIkit 填充满你的 Symbol。
 ![](https://raw.githubusercontent.com/weixin/weDesgin/master/img/2.jpeg)
 
-还有最标准的示例代码。
+还有最标准的示例。
 ![](https://raw.githubusercontent.com/weixin/weDesgin/master/img/5.jpeg)
 
 不用担心你的修改被覆盖，程序会自动找出来。
