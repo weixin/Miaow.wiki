@@ -1,6 +1,6 @@
 朋友，你的 Wechat UIkit 是不是永远都不是最新的？或者你有不小心弄乱了 UIkit 的困扰吗？
 
-微信工具箱又有新功能。
+微信工具箱又添新功能。
 
 ![](https://raw.githubusercontent.com/weixin/weDesgin/master/img/1.jpeg)
 
@@ -20,4 +20,4 @@
 
 ![](https://raw.githubusercontent.com/weixin/weDesgin/master/img/4.jpeg)
 
-或者你想玩的更hi的一点。如果你是WEUI、微信游戏、微信公众平台、微信城市服务等长线需求，想搭建一套给自己的小团队做起标准化，那么速度花上两分钟联系大菠萝来帮你定制吧。
+或者你想玩的更hi的一点。如果你是WEUI、微信游戏、微信公众平台、微信城市服务等长线需求，想搭建一套类似的Symbol库给自己的小团队做起标准化，那么速度花上两分钟联系大菠萝来帮你定制吧。
