@@ -1,6 +1,4 @@
-### 本功能用于团队制作属于自己的一整套 UIKit 设计标准，并用于团队成员快速协同。
-
-## 演示 gif
+### 本功能用于团队输出 UIKit 设计标准，并用于团队成员快速协同。
 
 ![uikit](https://raw.githubusercontent.com/weixin/WeSketch/master/docs/gif/uikit.gif)
 
