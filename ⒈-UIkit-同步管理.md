@@ -11,6 +11,8 @@
 
 ## 如何设置
 
+![uikitsetting](https://raw.githubusercontent.com/weixin/WeSketch/master/docs/gif/uikitsetting.gif)
+
    打开 WeSketch => 同步源设置。界面中出现如下界面。
    
    按照示例新增一个你已经制作好的并上传到网络的 UIKit 地址配置到界面中的输入框中。
