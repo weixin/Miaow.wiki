@@ -2,7 +2,7 @@
 
 ## 演示 gif
 
-[![uikit](https://raw.githubusercontent.com/weixin/WeSketch/master/docs/gif/uikit.gif)]
+![uikit](https://raw.githubusercontent.com/weixin/WeSketch/master/docs/gif/uikit.gif)
 
 
 ## 快速开始
