@@ -1,5 +1,10 @@
 ### 本功能用于团队制作属于自己的一整套 UIKit 设计标准，并用于团队成员快速协同。
 
+## 演示 gif
+
+[![uikit](https://raw.githubusercontent.com/weixin/WeSketch/master/docs/gif/uikit.gif)]
+
+
 ## 快速开始
 
    新建一个 Sketch 画板，选择 WeSketch => 管理 UIKit => 同步 UIKit，本插件为您提供了三个可使用的示例。
