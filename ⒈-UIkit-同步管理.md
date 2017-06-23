@@ -1,6 +1,6 @@
 ### 本功能用于团队输出 UIKit 设计标准，并用于团队成员快速协同。
 
-![uikit](https://raw.githubusercontent.com/weixin/WeSketch/master/docs/gif/uikit.gif)
+![uikit](https://raw.githubusercontent.com/weixin/WeSketch/gh-pages/docs/gif/uikit.gif)
 
 
 ## 快速开始
@@ -11,7 +11,7 @@
 
 ## 如何设置
 
-![uikitsetting](https://raw.githubusercontent.com/weixin/WeSketch/master/docs/gif/uikitsetting.gif)
+![uikitsetting](https://raw.githubusercontent.com/weixin/WeSketch/gh-pages/docs/gif/uikitsetting.gif)
 
    打开 WeSketch => 同步源设置。界面中出现如下界面。
    
