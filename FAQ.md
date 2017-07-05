@@ -2,7 +2,7 @@
 
 请升级到最新版本，至少也得44+    
 正常状态下应该长这样：    
-![]（https://user-images.githubusercontent.com/652276/27818125-f4a45222-60c6-11e7-85e5-606d1bf1a0d0.png）
+![](https://user-images.githubusercontent.com/652276/27818125-f4a45222-60c6-11e7-85e5-606d1bf1a0d0.png)
 
 ## 如何开发 Sketch 插件？
 
