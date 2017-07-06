@@ -1,3 +1,5 @@
+> ### [Wiki Video here](http://wximg.gtimg.com/tmt/app/WeSketch/resizeCut.mp4) for English users.
+
 ### 本功能用于快速解决一些占位 icon 需要扩大点击区域，或者 icon 需要导出统一尺寸但又不能拉伸的需求
 
 ![cut](https://raw.githubusercontent.com/weixin/WeSketch/gh-pages/docs/gif/cut.gif)
