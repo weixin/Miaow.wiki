@@ -2,7 +2,7 @@
 
 2. Translate [enUS.json](https://github.com/weixin/WeSketch/blob/master/WeSketch.sketchplugin/Contents/Sketch/i18n/enUS.json) into your local language, rename and upload it **[Here](https://github.com/weixin/WeSketch/upload/master/WeSketch.sketchplugin/Contents/Sketch/i18n)**
 
-![](http://ww1.sinaimg.cn/large/644eac00gy1fha6zrcugpj21ca064wfv.jpg)
+![screenshot](https://user-images.githubusercontent.com/1049575/27900109-85f06e98-625f-11e7-8966-253a2a6a887b.png)
 
 3. Done! Don't forget to add your author name :)
 
