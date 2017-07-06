@@ -1,3 +1,5 @@
+> ### [WiKi Video here](http://wximg.gtimg.com/tmt/app/WeSketch/uikit.mp4) for English users.
+
 ### 本功能用于团队输出 UIKit 设计标准，并用于团队成员快速协同。
 
 ![uikit](https://raw.githubusercontent.com/weixin/WeSketch/gh-pages/docs/gif/uikit.gif)
