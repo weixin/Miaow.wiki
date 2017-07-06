@@ -1,3 +1,7 @@
+> ### [Text replace Video here](http://wximg.gtimg.com/tmt/app/WeSketch/text.mp4) for English users.
+> ### [Font replace Video here](http://wximg.gtimg.com/tmt/app/WeSketch/font.mp4) for English users.
+> ### [Color replace Video here](http://wximg.gtimg.com/tmt/app/WeSketch/color.mp4) for English users.
+
 ### 本功能用于快速解决产品经理的反复无常的脑洞 （我们再改一下下，再改一下下，算了，换回第一版吧）
 
 1. 文字
