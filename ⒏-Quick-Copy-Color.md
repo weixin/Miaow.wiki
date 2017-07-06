@@ -1,3 +1,5 @@
+> ### [Color replace Video here](http://wximg.gtimg.com/tmt/app/WeSketch/colorcopy.mp4) for English users.
+
 ### 本功能是一个 geek GG 的特别需求
 
 ## 快速开始
