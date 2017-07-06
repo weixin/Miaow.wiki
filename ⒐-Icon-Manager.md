@@ -1,3 +1,5 @@
+> ### [Wiki Video here](http://wximg.gtimg.com/tmt/app/WeSketch/icon.mp4) for English users.
+
 ### 本功能提供常用 icon，并提供搜索功能，让你在使用 Sketch 完成交互稿的过程中不需要再费心去找 icon 了。
 
 ![icon](https://raw.githubusercontent.com/weixin/WeSketch/gh-pages/docs/gif/icon.gif)
