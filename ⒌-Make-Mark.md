@@ -1,3 +1,5 @@
+> ### [Wiki Video here](http://wximg.gtimg.com/tmt/app/WeSketch/mark.mp4) for English users.
+
 ### 本工具用于快速标注设计中对元素进行注解
 
 ![flag](https://raw.githubusercontent.com/weixin/WeSketch/gh-pages/docs/gif/flag.gif)
