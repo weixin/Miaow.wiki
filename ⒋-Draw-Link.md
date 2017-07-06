@@ -1,3 +1,5 @@
+> ### [Wiki Video here](http://wximg.gtimg.com/tmt/app/WeSketch/link.mp4) for English users.
+
 ### 本工具用于快速标注 UI 设计中的页面关系
 
 ![link](https://raw.githubusercontent.com/weixin/WeSketch/gh-pages/docs/gif/link.gif)
