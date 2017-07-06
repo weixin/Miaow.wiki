@@ -1,4 +1,4 @@
-> ### [WiKi Video here](http://wximg.gtimg.com/tmt/app/WeSketch/color.mp4) for English users.
+> ### [WiKi Video here](http://wximg.gtimg.com/tmt/app/WeSketch/colorsync.mp4) for English users.
 
 ### 本功能用于团队约定一套颜色标准，并用于团队成员快速协同。
 
