@@ -1,1 +1,1 @@
-VIDEO
+> ### [Wiki Video here](http://wximg.gtimg.com/tmt/app/WeSketch/preview.mp4) for English users.
